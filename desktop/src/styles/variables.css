@@ -1,0 +1,34 @@
+
+:root {
+  /* Backgrounds */
+  --color-background: #171821;
+  --color-sidebar: #1D1E29;
+  --color-surface: #242531;
+  --color-surface-hover: #2D2E3C;
+
+  /* Accent colors */
+  --color-primary: #9B85E8;
+  --color-primary-hover: #AC98F2;
+
+  /* Agent colors */
+  --color-aya: #B69AE8;
+  --color-owa: #79B9AD;
+
+  /* Text */
+  --color-text: #F2F0F8;
+  --color-text-secondary: #A5A3B2;
+  --color-text-muted: #777585;
+
+  /* Borders */
+  --color-border: #343542;
+
+  /* General */
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --radius-large: 18px;
+
+  --sidebar-width: 260px;
+
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
